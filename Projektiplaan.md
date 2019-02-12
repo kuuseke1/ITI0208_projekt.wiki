@@ -8,6 +8,7 @@ Süsteemi saab sisse kanda oma praeguse vormisoleku taseme (mida kui palju teha 
 * Treeningute sisestamine päevikusse
 
 ## Teine iteratsioon:
+* Lõplik UI
 * Algne test/vorm, kuhu saab oma andmed sisestada
 * Kava soovitus sisestatud andmete põhjal
 * Kasutaja tundma õppimine, treeningute põhjal harjutuste soovitamine
