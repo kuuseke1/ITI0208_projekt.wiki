@@ -3,4 +3,4 @@ Andmebaasi on võimalik lisada andmeid, neid hetkel ei valideerita ega kontrolli
 ### Javascripti väärkasutamine
 Kuritegelik isik võib lisada scripti meie tekstivälja
 ### Süsteemsed haavatused
-Autentimine pole krüpteeritud ja Spring Security nõuab ülevaatamist
+Autentimine pole krüpteeritud ja Spring Security nõuab ülevaatamist, samamoodi võib HTML injection juhtuda
